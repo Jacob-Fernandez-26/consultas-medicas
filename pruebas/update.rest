@@ -1,0 +1,13 @@
+### Actualizar una cita médica por ID (PUT)
+
+PUT http://localhost:5000/citas/2
+Content-Type: application/json
+
+{
+  "fecha_hora": "2025-06-21 11:00",
+  "medico": "Dr. Rivera",
+  "paciente": "Juan Pérez",
+  "motivo": "Seguimiento de tratamiento",
+  "estado": "Realizada",
+  "observaciones": "Paciente mejorado, próxima cita en 30 días"
+}

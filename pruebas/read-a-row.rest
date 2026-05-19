@@ -1,0 +1,4 @@
+### Obtener una sola cita médica por ID (GET)
+
+GET http://localhost:5000/citas/2
+Content-Type: application/json

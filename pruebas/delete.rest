@@ -1,0 +1,4 @@
+### Eliminar una cita médica por ID (DELETE)
+
+DELETE http://localhost:5000/citas/8
+Content-Type: application/json

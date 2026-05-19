@@ -1,0 +1,4 @@
+### Obtener todas las citas médicas (GET)
+
+GET http://localhost:5000/citas
+Content-Type: application/json

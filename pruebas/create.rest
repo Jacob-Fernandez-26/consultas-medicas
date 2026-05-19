@@ -1,0 +1,14 @@
+### Crear una nueva cita médica (POST)
+
+POST http://localhost:5000/citas
+Content-Type: application/json
+
+{
+  "fecha_hora": "2025-06-20 09:00",
+  "medico": "Dr. Rivera",
+  "paciente": "Juan Pérez",
+  "motivo": "Consulta de rutina",
+  "estado": "Agendada",
+  "observaciones": "Primera visita del paciente",
+  "user_id": 1
+}
